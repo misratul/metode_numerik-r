@@ -41,12 +41,12 @@ secant <- function(f, x0, x1, tol = 1e-6, max_iter = 100) {
   )
 }
 
-# Definisikan fungsi (menggunakan fungsi yang sama seperti modul sebelumnya)
+
 f <- function(x) {
   x^3 - x - 2
 }
 
-# Jalankan
+
 hasil_secant <- secant(
   f = f,
   x0 = 1,
